@@ -1,0 +1,51 @@
+name: Agent Skill 版反馈
+description: 技能安装、资料导入、命令行、模拟器适配或排轴结果。
+title: "[Agent Skill 版] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里是公开反馈区，请删除 UID、账号、设备标识、私人路径和个人截图。用最少的示例条件描述问题，无需公开完整面板、存档或回放。
+  - type: input
+    id: version
+    attributes:
+      label: 版本与运行环境
+      description: 填写发布页版本号、操作系统、Agent 类型和 Python 版本。可运行 scripts/p5x.py version 查看引擎版本。
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题分类
+      options:
+        - 安装或命令行
+        - 面板录入与识别
+        - 可选设备适配
+        - 缺少角色、武器或面具
+        - 技能倍率、资源或触发
+        - 排轴与搜索算法
+        - 改进建议
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤或使用场景
+      description: 请粘贴去掉私人路径和敏感参数的命令，注明模式、半场和能复现问题的最小配置。
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 实际表现与预期
+      description: 报错请附关键文字。数值问题请列出模拟值、实际观察与对应动作。建议可填写希望改进的地方。
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 公开前确认
+      options:
+        - label: 我已检查文字和附件，去除了个人资料、设备标识和凭据。
+          required: true
