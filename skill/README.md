@@ -1,8 +1,15 @@
 # Agent Skill 版
 
+> [!WARNING]
+> **数据尚未完整录入。** 部分角色、武器、面具技能和关卡机制仍待补录或实战核对。模拟分数和方案排名都可能与实战不同，请结合游戏内结果判断。
+
 [下载 Skill](https://github.com/madwht/p5x-rotation-planner/releases/latest/download/P5X-Agent-Skill.zip) · [反馈 Skill 问题](https://github.com/madwht/p5x-rotation-planner/issues/new?template=skill.yml) · [返回首页](../)
 
 **B 站 · Taylan有点懒**
+
+在“配置 → 自由排轴 → 技能面具”填写每个技能允许加入的面具，例如 `{"反叛":["虹蛇","马卡布"]}`。只有玩家指定的面具参与新增技能试排。请核对未登记搭配。
+
+已发布的 v6.561.7 沿用验收包，部分位置仍显示“本地试用”或“预览”。
 
 解压并保留整个 `p5x-rotation-planner` 文件夹。在支持本地 Skill 的 Agent 中加载该目录，或直接让 Agent 阅读 `SKILL.md` 并按说明运行随包程序。计算需要 Python 3.10 或更高版本。识图和设备控制均为可选功能。
 
