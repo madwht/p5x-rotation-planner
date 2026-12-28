@@ -1,7 +1,7 @@
 # Agent Skill 版
 
 > [!WARNING]
-> **数据尚未完整录入。** 部分角色、武器、面具技能和关卡机制仍待补录或实战核对。模拟分数和方案排名都可能与实战不同，请结合游戏内结果判断。
+> **已录入大部分数据，部分技能等级、倍率和触发机制仍待核实。** 目前收录 70 名同伴、490 档意识、143 件同伴武器和 156 张面具。 收录数量按图鉴条目统计。部分关卡计分和装备联动还需要实战核对，模拟分数与排名可能有偏差。
 
 [下载 Skill](https://github.com/madwht/p5x-rotation-planner/releases/latest/download/P5X-Agent-Skill.zip) · [反馈 Skill 问题](https://github.com/madwht/p5x-rotation-planner/issues/new?template=skill.yml) · [返回首页](../)
 
