@@ -9,7 +9,7 @@
 
 在“配置 → 自由排轴 → 技能面具”填写每个技能允许加入的面具，例如 `{"反叛":["虹蛇","马卡布"]}`。只有玩家指定的面具参与新增技能试排。请核对未登记搭配。
 
-已发布的 v6.561.7 沿用验收包，部分位置仍显示“本地试用”或“预览”。
+v6.561.10 公开测试版保留原验收包。部分位置仍有“本地试用”“预览”或“尚未发布”字样。
 
 解压并保留整个 `p5x-rotation-planner` 文件夹。在支持本地 Skill 的 Agent 中加载该目录，或直接让 Agent 阅读 `SKILL.md` 并按说明运行随包程序。计算需要 Python 3.10 或更高版本。识图和设备控制均为可选功能。
 
@@ -21,6 +21,19 @@ python -B -X utf8 scripts/p5x.py validate -i examples/demo.json
 python -B -X utf8 scripts/p5x.py layered -i examples/demo.json --seconds 30 --replay-out demo-replay.json --html demo.html
 python -B -X utf8 scripts/p5x.py feedback-link
 ```
+
+## 核对个人档案、面具和药品
+
+```text
+python -B -X utf8 scripts/p5x.py check-inputs -i examples/demo.json
+python -B -X utf8 scripts/p5x.py mask-skills -i examples/masks.json --mask 加百列
+python -B -X utf8 scripts/p5x.py mask-skills -i examples/highlights.json
+python -B -X utf8 scripts/p5x.py medicines -i examples/demo.json
+```
+
+把演示文件替换为自己的本地 JSON 路径即可核对现有数据。实装技能在“面具技能”字段，“技能面具”只指定新增候选的目标。效果相同的主角高光共用冷却。普通药品按场次设置库存，夏日美波有两朵花时可在同一回合连续开两次处方。用药步骤由玩家手动操作。
+
+档案校验通过仅表示输入结构有效。部分角色的技能等级仍按基础等级和意识推算，面具 Lv.9 数值只覆盖已核入口。详见包内 `references/mask-skills.md`、`references/medicines.md` 和模型核查清单。旧搜索断点请用原版继续。
 
 ## 按人物选择启示
 
