@@ -7,6 +7,20 @@
 
 **B 站 · Taylan有点懒**
 
+
+## v7.1.6 新命令
+
+在完整解压的 Skill 根目录执行。workbench 打开图形界面，需要本机 Tk。history 只读，edit-example 生成新轴，retest 批量复测并输出失败清单。
+
+```powershell
+python -B -X utf8 scripts/p5x.py history -i examples/kasumi-46.json
+python -B -X utf8 scripts/p5x.py workbench -i examples/kasumi-46.json
+python -B -X utf8 scripts/p5x.py edit-example -i examples -o my-axis.json
+python -B -X utf8 scripts/p5x.py retest -i examples/kasumi-retest.json -o my-report
+```
+
+[完整说明及面板字段](../WORKFLOW.md)。先冻结预测，再检查同一击的面板、增益、伤害和自动追加。通过记录留在本地，只把差异交给 Agent。侧栏实战模式不保存战斗记录，旧设备复核脚本属于核对流程。
+
 ## V7 · 先提出打法，再用程序验证
 
 将完整 Skill 目录交给能在本地运行程序的 Agent，附上自己的档案或已核对回放。没有原轴也可以从档案开始。

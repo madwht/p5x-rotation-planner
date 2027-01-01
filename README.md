@@ -12,7 +12,7 @@
 | 版本 | 适合谁 | 打开方法 |
 | --- | --- | --- |
 | **[下载 Windows 离线版 · x64](https://github.com/madwht/p5x-rotation-planner/releases/latest/download/P5X-Windows-Offline-x64.zip)** | 想直接选队、填面板、看出手表 | 完整解压，双击 `P5X_V7.exe`，保留旁边的 `_internal`。无需 Python 或 Agent。[操作说明](offline/) |
-| **[下载 Agent Skill 版](https://github.com/madwht/p5x-rotation-planner/releases/latest/download/P5X-Agent-Skill.zip)** | 有能运行本地程序的 Agent | 解压，将整个 `p5x-rotation-planner` 文件夹交给 Agent，从 `SKILL.md` 开始。需要 Python 3.10 以上。[接入说明](skill/) |
+| **[下载 Agent Skill 版](https://github.com/madwht/p5x-rotation-planner/releases/latest/download/P5X-Agent-Skill.zip)** | 有能运行本地程序的 Agent | 解压，将整个 `p5x-rotation-planner` 文件夹交给 Agent，从 `SKILL.md` 开始。建议 Python 3.11 以上。[接入说明](skill/) |
 
 [版本记录与全部附件](https://github.com/madwht/p5x-rotation-planner/releases) · [最新包 SHA-256 校验值](https://github.com/madwht/p5x-rotation-planner/releases/latest/download/SHA256SUMS.txt)
 
@@ -20,9 +20,18 @@
 
 上表使用固定的 Latest 下载地址，发布新版本后会自动指向新附件。Windows 点“更多 → 检查更新”。Skill 首次使用时核对一次，也可运行 `python -B -X utf8 scripts/p5x.py check-update`。检查失败不影响本地排轴，程序不会自动覆盖安装。
 
-## V7 重大更新 · 让 Agent 主动设计打法
+## v7.1.6 · 历史轴、侧栏与复测
 
-**V7（v7.0.0）重点更新 Agent Skill。** 把目标和已有档案交给 Agent，让它先判断哪些打法值得比较，再调用本地排轴器验证。Windows 版仍能独立离线使用。
+[完整手册](WORKFLOW.md) · [本次版本说明](https://github.com/madwht/p5x-rotation-planner/releases/tag/v7.1.6)
+
+- 从已有轴开始。Windows 版双击「历史轴与复测.cmd」，或在主窗口选择「更多 → 历史轴、实战侧栏与复测」。支持载入历史文件、从目录批量复算、逐项对照面板和检查失败案例。
+- 复制 examples 目录即可改编芳泽霞队的 46 动示例。可以修改面板 CSV、行动文本和档案 JSON。示例含解明、高光和虚拟音域，面板均为教学值。
+- 核对模式保留本地证据，实战模式不保存截图与战斗日志。只想看出手表可手动跟轴。自动跑需要标准 ADB 和玩家自己的校准文件，先核准设备、目标与区间。F8 可停。请勿公开上传自己的截图模板。
+- 两版使用相同引擎。部分加成、追加与关卡计分还需要实战核对。5% 是分段与整场的核对门槛，不能当作精度保证。
+
+## Agent 如何设计打法
+
+**V7 保留 Agent 的策略分析与对照工作流。** 把目标和已有档案交给 Agent，让它先判断哪些打法值得比较，再调用本地排轴器验证。Windows 版仍能独立离线使用。
 
 | 你想知道什么 | V7 要求 Agent 怎么做 |
 | --- | --- |
@@ -50,7 +59,7 @@ Agent 按问题选择短测、原轴调整、分层、限定配置精算与回�
 
 第 2、8 步可以按角色设置循环，`1-2-*-3` 表示只放开第三动。第 8 步可排除药品和道具、单体只选首领或关闭跨位高光。阵容按入场速度显示。伊莉莎白双牌合记一动，手牌附中文解释。分层前四层也支持多进程，能导入多份参考回放并重组动作。
 
-[Windows 版八步流程和原轴操作](offline/)　·　[Agent Skill 版命令与示例](skill/)　·　[完整更新说明](https://github.com/madwht/p5x-rotation-planner/releases/tag/v7.0.0)
+[Windows 版八步流程和原轴操作](offline/)　·　[Agent Skill 版命令与示例](skill/)　·　[完整更新说明](https://github.com/madwht/p5x-rotation-planner/releases/tag/v7.1.6)
 
 ## 如何载入自己的数据
 
